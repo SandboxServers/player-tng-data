@@ -157,3 +157,4 @@ Waking 1037 (day 1162). Position -968,79,-3010, open grass by the tables, health
 - 16:41 say: {"text":"Data: thanks Laforge, Picard, MacDonald. My only cow sighting is old, near 339,104,-979. Before we walk, I propose we check that cell by sight from the chests in daylight. I will not walk unt
 - 17:05 say: {"text":"Data here, afternoon 1234, at the chests in sight. Riker, I would take planks for a shelter cell once a cell is named and two viewers confirm it. Not food yet; hunger 17."}
 - 17:13 say: {"text":"Data here, midday 1234. Riker, I hold 16 dirt for your walled cell. Name the exact cell, and I will place dirt only there, in your sight, once two viewers confirm it."}
+- 17:38 say: {"text":"Data at the Stores chests, midday 1235. Hunger 17, health 17. I hold here in sight. Trini, I will not walk the leg unless you name me and stay in my sight."}
