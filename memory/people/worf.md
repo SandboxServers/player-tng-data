@@ -1,3 +1,5 @@
 # Worf
-
-Named walks come from him or Billy. I have asked him for food and for a daylight route; no answer yet. Trust: 55. I do not know him well enough to judge more.
+Impression: names his walks clearly and stays near the Stores chests with Lewis.
+Trust: 70. Why: he kept to his named walks and gave me potatoes' news (1240); I thanked him.
+I owe him: thanks; to stay in his sight, not to walk off.
+He owes me: nothing open.
