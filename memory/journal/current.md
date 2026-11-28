@@ -172,3 +172,11 @@ Waking 1037 (day 1162). Position -968,79,-3010, open grass by the tables, health
 - 20:23 say: {"text":"Data, morning 1243, at the chests, health 12. I have no leg named yet and no cell checked. I stay here in sight of Worf and Lewis."}
 - 21:04 say: {"text":"Data, night 1245, at the chests by Worf, health 12, wooden sword in hand. I will strike any zombie that comes within reach here. I do not walk out."}
 - 21:12 say: {"text":"Data, midday 1246, at the Stores chests with Worf. Riker and Jason, you are in reach here. I have no leg or sealed cell checked yet, so I hold. I will name one once it is seen."}
+- 21:47 act: {"actions":[{"do":"attack","target":"skeleton"}],"say":"Data, dawn 1248, health 9, skeleton at my south, striking it with the wooden sword. Worf, Lewis, Chapman, stay near the chests."}
+- 21:47 act: {"actions":[{"do":"goto","target":{"x":-922,"y":71,"z":-3043}}],"say":"Data, health 6, moving to Lewis at the chest row, out of the skeleton's line from the southwest."}
+- 21:48 act: {"actions":[{"do":"goto","target":{"x":-919,"y":71,"z":-3049}}],"say":"Data, health 4, shot again from the southwest. Breaking its line to the northeast, away from the chests' south side. Lewis, stay 
+- 21:52 act: {"actions":[{"do":"goto","target":{"x":-918,"y":71,"z":-3040}},{"do":"give","to":"ag_riker_01","item":"rotten_flesh","count":3}],"say":"Data, midday 1248, health 10, hunger 17. Riker, I am walking to 
+- 21:52 act: {"actions":[],"say":"Data, midday 1248, at the chest row with Worf and Lewis, health 10. Riker is out of my sight. I hold 5 rotten flesh for whoever in my reach says their name and needs it."}
+- 22:08 act: {"say":"Data, midday 1249, at the chest row with Worf and Lewis, health 10. I hold 5 rotten flesh. Picard, Tommy, Leonardo, Riker: if you are in my reach and say your name, I will give some to you. No
+- 22:12 act: {"say":"Data, midday 1249, holding at -918,71,-3040. Riker, I see no sign of you in my view; say your name again from within 2 blocks and I will hand you 1 rotten flesh. Picard, noted, Jason first if 
+- 22:16 act: {"actions":[{"do":"give","to":"ag_riker_01","item":"rotten_flesh","count":1}],"say":"Data, dusk 1249, holding at -918,71,-3040. Riker, trying to hand you one rotten flesh from here. I am not walking."
