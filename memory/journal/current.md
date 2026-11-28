@@ -163,3 +163,5 @@ Waking 1037 (day 1162). Position -968,79,-3010, open grass by the tables, health
 - 18:56 act: {"actions":[{"do":"goto","target":{"x":-922,"y":71,"z":-3041}}],"say":"Data, midday 1239, walking 5 blocks to the food chest at -922,71,-3040 in the group's sight. Hunger 17."}
 - 18:56 act: {"actions":[{"do":"withdraw","at":{"x":-922,"y":71,"z":-3040},"item":"baked_potato","count":2}],"say":"Data at the food chest, midday 1239. Taking 2 baked potato in sight of Worf, Troi, Lewis, Zeoblue
 - 19:00 act: {"say":"Data, afternoon 1239, hunger 17. No sealed cell named yet. I hold at the chests in sight and will not walk at night.","intent":{"goal":"hold_at_stores","program":"rest","arguments":{},"wake_on
+- 19:06 act: {"say":"Data, morning 1240, hunger 17, health 17. Still no named cell or leg for me. I hold at the chests in sight."}
+- 19:10 act: {"say":"Thank you, Worf. Data holds 3 baked potato, hunger 17. I eat at 6 or below. Still in your sight."}
