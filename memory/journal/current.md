@@ -168,3 +168,4 @@ Waking 1037 (day 1162). Position -968,79,-3010, open grass by the tables, health
 - 19:34 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Data, night 1241, zombie to my north, hit me for 3. Fighting it with the wooden sword, staying by the chests."}
 - 19:34 act: {"actions":[{"do":"goto","target":{"x":-923,"y":71,"z":-3041}}],"say":"Data alone at -934,76,-3018, health 12, fled a zombie. Going back to the Stores chests to the group."}
 - 19:43 act: {"actions":[],"say":"Data, midday 1241, at the Stores chests. Health 12, hunger 17, 3 potato held. I hold here with the group and will eat at hunger 6."}
+- 19:58 act: {"actions":[],"say":"Data, midday 1242, at the chests. Jason, Kat is sending melon. I hold 3 potato for myself and will not walk out alone. Troi, I have no dirt to spare."}
