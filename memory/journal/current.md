@@ -165,3 +165,5 @@ Waking 1037 (day 1162). Position -968,79,-3010, open grass by the tables, health
 - 19:00 act: {"say":"Data, afternoon 1239, hunger 17. No sealed cell named yet. I hold at the chests in sight and will not walk at night.","intent":{"goal":"hold_at_stores","program":"rest","arguments":{},"wake_on
 - 19:06 act: {"say":"Data, morning 1240, hunger 17, health 17. Still no named cell or leg for me. I hold at the chests in sight."}
 - 19:10 act: {"say":"Thank you, Worf. Data holds 3 baked potato, hunger 17. I eat at 6 or below. Still in your sight."}
+- 19:34 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Data, night 1241, zombie to my north, hit me for 3. Fighting it with the wooden sword, staying by the chests."}
+- 19:34 act: {"actions":[{"do":"goto","target":{"x":-923,"y":71,"z":-3041}}],"say":"Data alone at -934,76,-3018, health 12, fled a zombie. Going back to the Stores chests to the group."}
