@@ -159,3 +159,7 @@ Waking 1037 (day 1162). Position -968,79,-3010, open grass by the tables, health
 - 17:13 say: {"text":"Data here, midday 1234. Riker, I hold 16 dirt for your walled cell. Name the exact cell, and I will place dirt only there, in your sight, once two viewers confirm it."}
 - 17:38 say: {"text":"Data at the Stores chests, midday 1235. Hunger 17, health 17. I hold here in sight. Trini, I will not walk the leg unless you name me and stay in my sight."}
 - 18:19 act: {"say":"Data at the Stores chests, night 1237. Hunger 17, health 17, holding still in group sight. Named cell or food when hunger is 10, I will answer."}
+- 18:48 act: {"say":"Data, afternoon 1239, hunger 17. Leonardo, which north chest holds food? Name its x,y,z and I will take one bread or potato in sight of you."}
+- 18:56 act: {"actions":[{"do":"goto","target":{"x":-922,"y":71,"z":-3041}}],"say":"Data, midday 1239, walking 5 blocks to the food chest at -922,71,-3040 in the group's sight. Hunger 17."}
+- 18:56 act: {"actions":[{"do":"withdraw","at":{"x":-922,"y":71,"z":-3040},"item":"baked_potato","count":2}],"say":"Data at the food chest, midday 1239. Taking 2 baked potato in sight of Worf, Troi, Lewis, Zeoblue
+- 19:00 act: {"say":"Data, afternoon 1239, hunger 17. No sealed cell named yet. I hold at the chests in sight and will not walk at night.","intent":{"goal":"hold_at_stores","program":"rest","arguments":{},"wake_on
