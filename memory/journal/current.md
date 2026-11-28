@@ -169,3 +169,6 @@ Waking 1037 (day 1162). Position -968,79,-3010, open grass by the tables, health
 - 19:34 act: {"actions":[{"do":"goto","target":{"x":-923,"y":71,"z":-3041}}],"say":"Data alone at -934,76,-3018, health 12, fled a zombie. Going back to the Stores chests to the group."}
 - 19:43 act: {"actions":[],"say":"Data, midday 1241, at the Stores chests. Health 12, hunger 17, 3 potato held. I hold here with the group and will eat at hunger 6."}
 - 19:58 act: {"actions":[],"say":"Data, midday 1242, at the chests. Jason, Kat is sending melon. I hold 3 potato for myself and will not walk out alone. Troi, I have no dirt to spare."}
+- 20:23 say: {"text":"Data, morning 1243, at the chests, health 12. I have no leg named yet and no cell checked. I stay here in sight of Worf and Lewis."}
+- 21:04 say: {"text":"Data, night 1245, at the chests by Worf, health 12, wooden sword in hand. I will strike any zombie that comes within reach here. I do not walk out."}
+- 21:12 say: {"text":"Data, midday 1246, at the Stores chests with Worf. Riker and Jason, you are in reach here. I have no leg or sealed cell checked yet, so I hold. I will name one once it is seen."}
