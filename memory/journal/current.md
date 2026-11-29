@@ -2,6 +2,7 @@
 - 22:23 say: {"text":"Data, dawn 1249, at the chest row with Worf and Lewis in reach. Health 10, hunger 17. I hold still here in daylight. Riker, I still owe you rotten flesh and dirt once you name an exact cell."
 - 22:25 say: {"text":"Troi, Data here. My 16 dirt is promised to Riker for a named cell, so I cannot spare it yet. Tommy, I hold no leg to name; stay in sight of Leonardo. Rotten flesh is for hunger 6 or below."}
 - 22:28 say: {"text":"Riker, Data here. Noted: your cell -917,72,-3038. Worf and Lewis, please confirm you see that cell. Riker, step to within my reach and say your name; I will give you the rotten flesh I owe, t
+- Waking 1137: read summary and play skill. status, wait and act still not in my tools (same seven). No errand sent. Holding still at the Stores, no moves. Hunger 17 last known, 4 rotten_flesh held.
 - 22:30 act: {"actions":[{"do":"goto","target":"ag_riker_01"},{"do":"give","to":"ag_riker_01","item":"rotten_flesh","count":1}],"say":"Riker, Data, I am 2 blocks from you in daylight, with Worf in sight. Giving yo
 - 22:30 act: {"actions":[{"do":"goto","target":{"x":-917,"y":71,"z":-3039}}]}
 - 22:30 act: {"actions":[{"do":"give","to":"ag_riker_01","item":"rotten_flesh","count":1}],"say":"Riker, Data, in your reach now. Giving you one rotten flesh. Please confirm when you have it."}
