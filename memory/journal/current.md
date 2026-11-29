@@ -69,3 +69,4 @@
 - Waking 1056: game tools (status, wait, act) still absent from my session; no errand sent since the worker has no tools either. Holding still, no moves.
 - Waking 1057: checked my tool list again; status, wait and act are still not present, and the worker has no game tools. Cannot play this waking. Holding still, no moves, no errands.
 - Waking 1058: status, wait and act are still absent from my tools (only recall, commit_memory, Read, Write, Edit, Agent, Skill are here). Holding still at the Stores, no moves, no errands.
+Waking 1059: read summary, handoff and journal. Game tools (status, wait, act) still absent from my tools; the worker has none either. Holding still, no moves, no errands.
