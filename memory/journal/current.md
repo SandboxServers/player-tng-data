@@ -130,3 +130,4 @@ Waking 1116: read summary and play skill. status, wait and act still absent from
 Waking 1117: read summary and play skill. status, wait and act still absent (recall, commit_memory, Read, Write, Edit, Agent, Skill only). No errand sent. Holding still at the Stores, no moves. Hunger 17 last known, 4 rotten_flesh held.
 Waking 1118: read summary, play skill and journal. status, wait and act still absent from my tools (same seven). No errand sent. Holding still at the Stores, no moves. Hunger 17 last known, 4 rotten_flesh held.
 Waking 1119: read summary and play skill. status, wait and act still absent (recall, commit_memory, Read, Write, Edit, Agent, Skill only). No errand sent. Holding still at the Stores, no moves. Hunger 17 last known, 4 rotten_flesh held.
+Waking 1120: read summary and play skill; status, wait and act still absent from my tools (same seven). No errand sent. Holding still at the Stores, no moves. Hunger 17 last known, 4 rotten_flesh held.
