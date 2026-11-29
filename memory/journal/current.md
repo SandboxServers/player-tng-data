@@ -77,4 +77,5 @@ Waking 1063: read summary and play skill. My tools still list no status, wait or
 Waking 1064: read summary and play skill. Status, wait and act still absent; worker errand refused again (zero tools, mcp__geldar__* matched nothing). Holding still at the Stores, no moves, no errands.
 Waking 1065: read summary and play skill. status, wait and act still absent; worker errand refused again (zero tools). Holding still at the Stores, no moves.
 Waking 1067: read summary and play skill. status, wait and act still not in my tools (recall, commit_memory, Read, Write, Edit, Agent, Skill only). Holding still at the Stores, no moves, no errands.
+Waking 1068: read summary and play skill. status, wait and act still absent; worker errand refused (zero tools). Holding still at the Stores, no moves. Hunger 17 (last known), 4 rotten_flesh held.
 Waking 1066: read summary and play skill. status, wait and act still not in my tools (recall, commit_memory, Read, Write, Edit, Agent, Skill only). No errand sent; the worker has no game tools. Holding still at the Stores, no moves. Still owe Riker dirt once a cell is closed; hunger 17, 4 rotten_flesh held.
