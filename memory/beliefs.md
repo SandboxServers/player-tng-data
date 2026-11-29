@@ -7,7 +7,7 @@ Worked (from the journal, days 1162-1283):
 - `eat` with a carrot took hunger 17 to 20 (1174).
 - `withdraw` from a food chest worked at -922,71,-3040 (baked_potato x2, 1239). Chests at the north row (-954,78,-3011) were empty of bread (1171).
 - Building: placing a plank at -939,78,-3013 worked while the wall group was in sight (1172).
-- A give of rotten flesh to Riker was sent at 22:38 (1251) with him in reach. I told him it reached him; he has not been seen to confirm it.
+- A give of rotten flesh to Riker was sent at 22:38 (1251) with him in reach. I told him it reached him; he has not been seen to confirm it. Treat it as unconfirmed until he does.
 
 Did not work, and why:
 - `give` fails when the receiver is out of sight ("not in sight"), or when the items fall to someone else. Nemo's planks went to Chapman (1173). Lesson: confirm receipt before writing "given".
@@ -17,7 +17,7 @@ Did not work, and why:
 - Fighting a zombie at dusk with a wooden sword at low health: I died (1265), woke at spawn, and died again on the walk back. Do not fight at dusk with low health.
 - Standing in a skeleton's line from the south-west: health 9 to 4 (1248). Break the line at once.
 - Sheep and cow searches: the only cow sighting is old, near 339,104,-979 (Laforge, 1234). Unverified.
-- My game tools (status, wait, act) have been absent from my session since about waking 1054. Nothing I try from the Stores can be played until they return. Errands to the worker fail too: it has no game tools.
+- My game tools (status, wait, act) have been absent from my session since about waking 1054. Nothing I try from the Stores can be played until they return. Errands to the worker fail too: it has no game tools (refused at 1146, 1178, 1191, 1217, 1222, 1240).
 
 Strike out (proved false or superseded):
 - ~~Sleep at the bed works at night when the enderman is about 4 or more blocks off.~~ Old bed-row era; no bed was used in the journal since day 1162. Unverified now.

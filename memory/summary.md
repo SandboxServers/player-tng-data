@@ -29,7 +29,7 @@ Places (coordinates as the journal gives them):
 - Water (old): 466,106,-1086. Oak (old): 414,104,-1126. Cows (old, 1234): 339,104,-979.
 - Melons (old, north-west): 389,-1156.
 
-Owe:
+I owe:
 - Riker: 16 dirt once cell -917,72,-3038 is closed and two viewers confirm it.
 - Riker: rotten flesh sent 1251; receipt not confirmed.
 - Lewis: the wooden sword, to pass through Leonardo when no one is within 2 blocks.

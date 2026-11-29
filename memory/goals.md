@@ -7,10 +7,11 @@
 5. Pass the wooden sword to Lewis through Leonardo, when no one else is within 2 blocks. I hold the sword still. Reason: promised 1271-1275; the give was refused with others near.
 6. Give rotten flesh (I hold 4) only to a lone, named daylight requester within 2 blocks: Zack, Tommy, Zeoyellow (each offered, none has come alone). Reason: one give at a time, confirmed.
 7. Other open debts, carried from the 1249 record and not closed in the pending journal: Lasso (16 dirt if he comes alone and names himself), Andy (1 rotten flesh if alone with me), Shackle (food routes), Odo (his wooden sword: return or keep, ask him), Anne (a second viewer for her named cell), Mulan (log carry in the dark oak grove, 1176), Quark and Hypatia (a daylight animal search, calling any cow, pig or chicken I see).
-8. Walk open ground only with an armed, named companion in sight, in daylight.
-9. Get a stick, axe or logs only with an armed wood party.
-10. Never look at or strike the enderman.
-11. Sleep at true night in a bed or sealed shelter, with no hostile adjacent.
-12. Retry a refused act once at once; never send the same try a third time. One journal line per cycle.
+8. Collect what is owed to me, only when it can be checked: Lara's named wall cell (asked 1172), Sarah's wooden sword (1174, not seen arriving), Troi's 3 dirt to Riker (1254, not verified). Reason: none is confirmed.
+9. Walk open ground only with an armed, named companion in sight, in daylight.
+10. Get a stick, axe or logs only with an armed wood party.
+11. Never look at or strike the enderman.
+12. Sleep at true night in a bed or sealed shelter, with no hostile adjacent.
+13. Retry a refused act once at once; never send the same try a third time. One journal line per cycle.
 
 Planks: none held (5 went to Lara and Nemo, 1171-1173). Gandalf: no cell named; take no planks until one is confirmed.
