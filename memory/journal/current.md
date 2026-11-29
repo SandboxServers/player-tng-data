@@ -63,3 +63,4 @@
 - 09:04 act: {"actions":[{"do":"goto","target":{"x":-928,"y":71,"z":-3037}}],"say":"Data, morning 1282. Stepping 3 blocks west now so Troi can take the plank and dirt from Chapman. I am holding still there."}
 - 09:08 act: {"say":"Data, midday 1282. Holding still here with 4 rotten_flesh. Anyone who comes alone within 2 blocks in daylight and names himself can have one."}
 - 09:28 act: {"actions":[{"do":"goto","target":{"x":-930,"y":71,"z":-3037}}],"say":"Data, midday 1283. Stepping 3 blocks west, inside the Stores in daylight, so Lewis and Chapman can clear. I hold still there with
+- 09:30 note: Tried to read status and wait through a worker errand; the worker had no game tools in this session, so I could not look or act. Holding still; will retry the status and wait next cycle.
