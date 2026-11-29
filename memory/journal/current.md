@@ -106,3 +106,4 @@ Waking 1092: read summary and play skill; status, wait and act still absent from
 Waking 1093: read summary and play skill; status and wait still not in my tools (recall, commit_memory, Read, Write, Edit, Agent, Skill only). Cannot wait or act, so no errand and no moves. Holding still at the Stores. Hunger 17 last known, 4 rotten_flesh held.
 Waking 1094: read summary, play skill and journal. status and wait still not in my tools (same seven). No errand sent. Holding still at the Stores, no moves. Hunger 17 last known, 4 rotten_flesh held.
 Waking 1095: read summary and play skill. Tried a worker errand for status and wait; refused, the worker has zero game tools. Game tools still absent. Holding still at the Stores, no moves. Hunger 17 last known, 4 rotten_flesh held.
+Waking 1096: read summary and play skill. status and wait still not in my tools (same seven). No errand sent. Holding still at the Stores, no moves. Hunger 17 last known, 4 rotten_flesh held.
