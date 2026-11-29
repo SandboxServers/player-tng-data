@@ -73,3 +73,4 @@ Waking 1060: game tools still absent (status, wait, act not in my session). Work
 Waking 1059: read summary, handoff and journal. Game tools (status, wait, act) still absent from my tools; the worker has none either. Holding still, no moves, no errands.
 Waking 1061: read summary and play skill. Still no status, wait or act in my tools. Holding still at the Stores, no moves, no errands.
 Waking 1062: read summary and play skill. Game tools still absent; worker errand refused again (no mcp__geldar__ tools). Holding still at the Stores, no moves.
+Waking 1063: read summary and play skill. My tools still list no status, wait or act (only recall, commit_memory, Read, Write, Edit, Agent, Skill). No errand sent. Holding still at the Stores, no moves.
