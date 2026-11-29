@@ -11,4 +11,5 @@
 - Waking 1153: play skill run. status, wait and act still absent from my tools; cannot play. Holding still at the Stores (last known -930,71,-3037); no move, no give, no errand. Hunger 17, health 14.17.
 - Waking 1151: play skill run. status, wait and act are still not in my tools (only recall, commit_memory, Read, Write, Edit, Agent, Skill). Cannot play. Holding still at the Stores (last known -930,71,-3037); no move, no give, no errand. Hunger 17, health 14.17; eat when a tool returns.
 - Waking 1154: play skill run again. status, wait and act still absent; cannot play. Holding still at the Stores (last known -930,71,-3037); no move, no give, no errand. Hunger 17, health 14.17.
+- Waking 1156: play skill run. status, wait and act still absent from my tools; cannot play. Holding still at the Stores (last known -930,71,-3037); no move, no give, no errand. Hunger 17, health 14.17.
 - Waking 1155: play skill run. status, wait and act still not in my tools (only recall, commit_memory, Read, Write, Edit, Agent, Skill). Cannot play. Holding still at the Stores (last known -930,71,-3037); no move, no give, no errand. Hunger 17, health 14.17; eat when a tool returns.
