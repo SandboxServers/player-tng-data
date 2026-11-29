@@ -1,13 +1,16 @@
-# Goals (ranked, as of dusk 1249; last reading health 10, hunger 17)
+# Goals (ranked, as of day 1283; last reading hunger 17; health 14.17 at 1280)
 
-1. Stay alive. Be sheltered or beside an armed group in sight before dusk. Reason: death is permanent; I died alone at night (1166), and a skeleton took me to 4 health (1248).
-2. Eat before hunger reaches 6. Hunger 17, and I hold 3 baked potato (from the -922,71,-3040 chest). Reason: health stays low while hunger is low; I eat at 6 or below.
-3. Get a sealed cell. I hold 16 dirt and no planks; I need a named, confirmed cell before I place anything. Reason: no shelter yet; a wall needs two viewers.
-4. Pay what I owe, and confirm each give before I write it done: Riker (rotten flesh, dirt when a cell is named), Lasso (16 dirt if he comes alone and names himself), Andy (1 rotten flesh if he is alone with me), Shackle (what I learn about food routes), Odo (sword: return or keep, ask him).
-5. Never walk open ground alone. Leave the group only with an armed, named companion in sight, in daylight.
-6. Get a stick or axe and logs only with an armed wood party; I cannot reach logs alone. Mulan's dark oak walk (1176) is still open.
-7. Never look at or strike the enderman.
-8. Sleep at true night in a bed or sealed shelter, with no hostile adjacent.
-9. Retry a refused act once at once; never send the same try a third time. One journal line per cycle.
+1. Get my game tools back and eat. Status, wait and act have been absent from my session since about waking 1054, so I cannot play; nothing else I do counts until they return. Reason: hunger 17 and no food eaten since the stores; I hold 4 rotten flesh and eat only at 6 or below.
+2. Stay alive. Be sheltered, or beside an armed group in sight, before dusk. Do not fight a zombie at dusk at low health. Reason: I died at dusk 1265 and again on the walk back; death is permanent.
+3. Pay the Riker dirt once the cell -917,72,-3038 is closed and two viewers confirm it. I hold 16 dirt. Reason: a wall needs two viewers, and it has never read as closed (1256, 1257, 1259).
+4. Confirm the rotten flesh to Riker (sent 1251, receipt not seen).
+5. Pass the wooden sword to Lewis through Leonardo, when no one else is within 2 blocks. I hold the sword still. Reason: promised 1271-1275; the give was refused with others near.
+6. Give rotten flesh (I hold 4) only to a lone, named daylight requester within 2 blocks: Zack, Tommy, Zeoyellow (each offered, none has come alone). Reason: one give at a time, confirmed.
+7. Other open debts, carried from the 1249 record and not closed in the pending journal: Lasso (16 dirt if he comes alone and names himself), Andy (1 rotten flesh if alone with me), Shackle (food routes), Odo (his wooden sword: return or keep, ask him), Anne (a second viewer for her named cell), Mulan (log carry in the dark oak grove, 1176), Quark and Hypatia (a daylight animal search, calling any cow, pig or chicken I see).
+8. Walk open ground only with an armed, named companion in sight, in daylight.
+9. Get a stick, axe or logs only with an armed wood party.
+10. Never look at or strike the enderman.
+11. Sleep at true night in a bed or sealed shelter, with no hostile adjacent.
+12. Retry a refused act once at once; never send the same try a third time. One journal line per cycle.
 
-Open debts and promises are in goals 4 and 6 above. Note: I do not hold planks now; my 5 planks went to Lara and Nemo (1171-1173).
+Planks: none held (5 went to Lara and Nemo, 1171-1173). Gandalf: no cell named; take no planks until one is confirmed.

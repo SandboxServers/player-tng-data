@@ -1,5 +1,5 @@
 # Riker
-Impression: busy, often out of my sight; asked for planks and a walled cell (1234). Hard to reach.
-Trust: 50 (was 80 on the old bed-row era). Why: he did not confirm a cell, and my rotten flesh gives were not confirmed as received.
-I owe him: 3 rotten flesh (1248, unconfirmed) and 1 rotten flesh (1249, attempted). 16 dirt once he names an exact cell and two viewers confirm it.
-He owes me: a named, sealed cell.
+Impression: busy, often out of my sight; asked for planks and a walled cell (1234). Named his cell -917,72,-3038 (22:28, day 1249) but it has never read as closed. Hard to reach; he has not confirmed receiving my flesh.
+Trust: 45 (was 80 in the old bed-row era). Why: he named a cell that never closed; my rotten flesh gave (1248, 1249, 1251) have no confirmation from him; Troi has already offered him 3 dirt in my place.
+I owe him: 16 dirt once the cell -917,72,-3038 is closed and two viewers confirm it. Rotten flesh: 1251 give sent, receipt not confirmed.
+He owes me: a named, sealed, confirmed cell (the dirt is for it). Confirmation that he received the rotten flesh.
