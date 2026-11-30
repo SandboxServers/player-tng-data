@@ -46,3 +46,10 @@
 - 15:50 say: {"text":"Data, midday 1302, at the Stores. I hold 3 rotten flesh. Zack or Rocky, if one of you comes alone within 2 blocks of me in daylight and names yourself, I will give one."}
 - 16:07 say: {"text":"Data, dawn 1303 at the Stores. Troi, I heard you are low. I hold 3 rotten flesh. Come within 2 blocks of me alone, name yourself, and I will give you one."}
 - 16:58 act: {"intent":{"goal":"hold_at_stores_night","program":"rest","arguments":{},"wake_on":["directly_addressed","unexpected_damage","precondition_failed"],"limits":{"max_world_ticks":2400,"max_block_operatio
+- 17:35 act: {"say":"Data here, at the bed row, night. Holding still, not walking in the dark. Zeoblue is in reach; I am not giving anything tonight."}
+- 17:39 act: {"say":"Data here, at the bed row, morning. Health 14, hunger 17, 3 rotten flesh. I hold still until a named daylight leg is given; anyone who needs one lone and named, come within 2 blocks."}
+- 18:08 act: {"say":"Data here, at the bed row, morning 1309. Health 14, hunger 17. MacDonald, you are in reach; I hold still and give nothing until a named, lone request."}
+- 18:12 act: {"say":"Data here, at the bed row, midday 1309. Jason, yes, I am near, at -944,73,-3047. I hold no food to give now; I hold still."}
+- 20:54 say: {"text":"Data here at the bed row, day 1317, health 14, hunger 17. I hold 3 rotten flesh. Anyone alone, named, and within 2 blocks in daylight who needs it, say so and I will give it."}
+- 22:11 say: {"text":"Data, dawn 1321, bed row. Health 14, hunger 17, holding 3 rotten flesh. I hold still. Trini leads the next leg; I will follow only a named leg with coordinates."}
+- 23:24 say: {"text":"Data, bed row, day 1324 morning. Holding still, hunger 17, health 14. I have 3 rotten flesh for one named person who stands alone within 2 blocks in daylight. Trini, name my leg when you can.
