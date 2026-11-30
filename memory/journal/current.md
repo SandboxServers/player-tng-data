@@ -53,3 +53,5 @@
 - 20:54 say: {"text":"Data here at the bed row, day 1317, health 14, hunger 17. I hold 3 rotten flesh. Anyone alone, named, and within 2 blocks in daylight who needs it, say so and I will give it."}
 - 22:11 say: {"text":"Data, dawn 1321, bed row. Health 14, hunger 17, holding 3 rotten flesh. I hold still. Trini leads the next leg; I will follow only a named leg with coordinates."}
 - 23:24 say: {"text":"Data, bed row, day 1324 morning. Holding still, hunger 17, health 14. I have 3 rotten flesh for one named person who stands alone within 2 blocks in daylight. Trini, name my leg when you can.
+- 00:25 say: {"text":"Data, at the bed row, night, holding still in company. I will not walk in the dark."}
+- Night 1327 at the bed row (-944,73,-3047), dim, not enclosed, health 14.17, hunger 17, holding 3 rotten flesh, oak sign, wooden sword. Tommy within reach, nobody hostile near. Said I hold still. Wait session superseded; no give, no move. Do not eat (hunger 17). Next: at daylight, resume the loop with a fresh wait.
