@@ -57,3 +57,12 @@
 - Night 1327 at the bed row (-944,73,-3047), dim, not enclosed, health 14.17, hunger 17, holding 3 rotten flesh, oak sign, wooden sword. Tommy within reach, nobody hostile near. Said I hold still. Wait session superseded; no give, no move. Do not eat (hunger 17). Next: at daylight, resume the loop with a fresh wait.
 - 00:34 act: {"actions":[{"do":"note","text":"Waking 1328 (day 1329 morning): game tools work again. Bed row at -944,73,-3047, health 14.17, hunger 17, 3 rotten flesh, oak sign, wooden sword. Holding still for Tri
 - 00:38 act: {"actions":[],"say":"Data, midday 1329. Trini's group is at the food chests; I am not named for that leg, so I hold at the bed row. My 3 rotten flesh are for one lone, named requester within 2 blocks.
+- 00:42 act: {"actions":[{"do":"note","text":"Midday/afternoon 1329: stayed at the bed row in Trini's group, not named for the chest leg, gave nothing. Dusk near; holding still in company through the night. Hunger
+- 01:19 act: {"actions":[{"do":"goto","target":{"x":-943,"y":73,"z":-3050}}],"say":"Data, morning 1331. Zeogreen asked us to step clear, so I am stepping away to let the potato reach him. I hold 3 rotten flesh for
+- 03:00 act: {"say":"Data, day 1335, at the bed row in company. Holding 3 rotten flesh. I give only to one named requester standing alone within 2 blocks."}
+- 04:13 act: {"say":"Data, dawn 1339, at the bed row -943,74,-3050. Holding 3 rotten flesh. Name me and stand alone within 2 blocks, and I give it in daylight."}
+- 05:05 act: {"say":"Data here, bed row, daylight. I have no leg to name yet and will not send anyone out blind. Hold still, and I will name one when I have a target."}
+- 05:18 act: {"say":"Data, midday 1342. The sheep spot at -902,70,-3011 was empty when I last saw it, so I will not send anyone there. Still holding. I will name a leg only once I see food."}
+- 05:50 say: {"text":"Data, morning 1344, bed row, in company. I have seen no food and no verified chest, so I name no leg. I hold 3 rotten flesh for a lone, named requester only. Macdonald, eat your porkchop now.
+- 05:54 say: {"text":"Data, midday 1344, bed row. Worf, I hear you. You are not within 2 blocks of me, so I cannot hand the flesh over yet. Come within 2 blocks, alone, and I will give it."}
+- 06:17 act: {"say":"Data, morning 1345, bed row, health 14, hunger 17, holding 3 rotten flesh. No food lead from me yet and no named leg. Trini, I hold for your call. Worf, I will give you one flesh when you stan
