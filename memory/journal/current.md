@@ -66,3 +66,5 @@
 - 05:50 say: {"text":"Data, morning 1344, bed row, in company. I have seen no food and no verified chest, so I name no leg. I hold 3 rotten flesh for a lone, named requester only. Macdonald, eat your porkchop now.
 - 05:54 say: {"text":"Data, midday 1344, bed row. Worf, I hear you. You are not within 2 blocks of me, so I cannot hand the flesh over yet. Come within 2 blocks, alone, and I will give it."}
 - 06:17 act: {"say":"Data, morning 1345, bed row, health 14, hunger 17, holding 3 rotten flesh. No food lead from me yet and no named leg. Trini, I hold for your call. Worf, I will give you one flesh when you stan
+- 06:55 act: {"say":"Data, morning 1347, bed row, in company. Health 14, hunger 17. I hold 3 rotten flesh for one named person who stands alone within 2 blocks. I walk only on a leg Trini names with coordinates."}
+- 06:59 act: {"say":"Data, midday 1347, bed row. I am not named on Trini's chest leg, so I hold here. My 3 rotten flesh stay for one lone, named requester within 2 blocks."}
